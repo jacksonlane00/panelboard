@@ -1,0 +1,71 @@
+{
+  "elements": [
+    {
+      "name": "Button",
+      "what": "The main button, and the same one switched off.",
+      "source": "page.css",
+      "style": { "display": "flex", "gap": { "var": "--space" } },
+      "children": [
+        {
+          "text": "Save changes",
+          "style": {
+            "padding": [{ "var": "--space" }, "20px"],
+            "border-radius": { "var": "--corner" },
+            "background": { "var": "--button-fill" },
+            "color": { "var": "--paper" },
+            "font-weight": { "var": "--weight-strong" }
+          }
+        },
+        {
+          "text": "Not yet",
+          "style": {
+            "padding": [{ "var": "--space" }, "20px"],
+            "border-radius": { "var": "--corner" },
+            "background": { "var": "--button-fill" },
+            "color": { "var": "--paper" },
+            "font-weight": { "var": "--weight-strong" },
+            "opacity": { "var": "--opacity-off" }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Card",
+      "what": "A heading, a line of text, and a surface inside.",
+      "source": "page.css",
+      "style": {
+        "width": "240px",
+        "padding": { "var": "--space" },
+        "border": [{ "var": "--stroke" }, "solid", { "var": "--ink" }],
+        "border-radius": { "var": "--corner" },
+        "background": { "var": "--paper" },
+        "color": { "var": "--ink" },
+        "font-size": { "var": "--text-body" },
+        "box-shadow": { "var": "--shadow" }
+      },
+      "children": [
+        { "text": "A heading", "style": { "font-family": { "var": "--heading" }, "font-size": "24px" } },
+        { "text": "Text under it." },
+        {
+          "text": "A surface inside the card.",
+          "style": {
+            "margin-top": { "var": "--space" },
+            "padding": { "var": "--space" },
+            "border": [{ "var": "--stroke" }, "solid", { "var": "--ink" }],
+            "border-radius": { "var": "--corner-inside" }
+          }
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "tier": "final",
+      "name": "The page",
+      "file": "shots/page.png",
+      "scale": 2,
+      "corner": { "var": "--corner" },
+      "what": "Listed before its picture exists. Open index.html, take a picture and save it there."
+    }
+  ]
+}

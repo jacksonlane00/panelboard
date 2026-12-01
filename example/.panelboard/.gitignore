@@ -1,0 +1,9 @@
+# Made by Panelboard, rebuilt at will. The ledger, the config and the reader are the parts to commit.
+data.json
+draft.json
+layout.json
+rounds/
+shots/
+cache/
+__pycache__/
+*.tmp

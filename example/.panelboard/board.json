@@ -1,0 +1,34 @@
+{
+  "accent": "--accent",
+  "tiers": {
+    "variables": {"about": "The few choices this page is built from. Move one here and the parts below move with it."}
+  },
+  "sections": [
+    {"tier": "origin", "title": "Colours", "rule": "Paper, ink and one green. Nothing else has a colour.", "cards": [
+      {"var": "--paper", "label": "Paper", "what": "The page."},
+      {"var": "--ink", "label": "Ink", "what": "Every word and line."},
+      {"var": "--accent", "label": "Green", "what": "The one thing to press."}
+    ]},
+    {"title": "Type", "rule": "One serif for headings, two sizes, one strong weight.", "cards": [
+      {"var": "--heading", "label": "Heading face", "what": "Titles only. Body text is the system font."},
+      {"var": "--text-title", "label": "Title", "what": "One per page. Grows with the window."},
+      {"var": "--text-body", "label": "Body", "what": "Everything that is read."},
+      {"var": "--weight-strong", "label": "Strong", "what": "Titles and the button."}
+    ]},
+    {"title": "Space and corner", "rule": "One gap and one corner. An inside corner is the corner less half the gap.", "cards": [
+      {"var": "--space", "label": "Gap", "what": "Between any two parts, and a card's padding."},
+      {"var": "--corner", "label": "Corner", "what": "The outside of a card."},
+      {"var": "--corner-inside", "label": "Inside corner", "what": "Worked out, so the two curves stay parallel."},
+      {"var": "--size-page", "label": "Page width", "what": "The widest a line of text gets."}
+    ]},
+    {"title": "Line and depth", "rule": "A hairline separates. A shadow lifts. Faded means off.", "cards": [
+      {"var": "--stroke", "label": "Hairline", "what": "Borders and dividers."},
+      {"var": "--shadow", "label": "Lift", "what": "A card above the page."},
+      {"var": "--opacity-off", "label": "Off", "what": "A control that cannot be used."}
+    ]},
+    {"title": "Motion", "rule": "One duration and one curve, for everything that moves.", "cards": [
+      {"var": "--duration", "label": "Duration", "what": "How long a change takes."},
+      {"var": "--ease", "label": "Curve", "what": "Quick to start, soft to land."}
+    ]}
+  ]
+}

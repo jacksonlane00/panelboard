@@ -1,0 +1,26 @@
+:root {
+  --paper: #f6f5f1;
+  --ink: oklch(0.25 0.02 260);
+  --accent: #2f6f5e;
+  --button-fill: var(--accent);
+
+  --heading: Georgia, serif;
+  --text-body: 0.9375rem;
+  --text-title: clamp(1.5rem, 4vw, 2rem);
+  --weight-strong: 600;
+
+  --space: 12px;
+  --size-page: 720px;
+
+  --corner: 12px;
+  --corner-inside: max(0px, calc(var(--corner) - var(--space) / 2));
+  --stroke: 1px;
+
+  --opacity-off: 0.4;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.08), 0 8px 24px rgb(0 0 0 / 0.1);
+
+  --duration: 160ms;
+  --ease: cubic-bezier(0.3, 0.8, 0.4, 1);
+
+  --layer-menu: 40;
+}

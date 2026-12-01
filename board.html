@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panelboard</title>
+  <!-- No build step, no libraries, and no project's names: what is on the board comes from /api/state (SCHEMA.md). -->
+  <link rel="stylesheet" href="/board.css">
+  <script src="/board.js" defer></script>
+</head>
+<body>
+  <div id="stage" tabindex="0" aria-label="Board canvas">
+    <div id="world"></div>
+  </div>
+
+  <div class="bar" id="top">
+    <b id="title"></b>
+    <button class="btn on" id="moveMode" title="V">Move</button>
+    <button class="btn" id="noteMode" title="N">Note</button>
+    <button class="btn" id="showNotes">All notes</button>
+    <button class="btn" id="undo" title="⌘Z" disabled>Undo</button>
+    <button class="btn" id="showHistory">History</button>
+    <button class="btn go" id="showSubmit">Submit</button>
+    <span class="st" id="status" role="status">Opening…</span>
+  </div>
+
+  <div class="bar" id="zoom">
+    <button class="btn" id="zoomOut" aria-label="Zoom out">−</button>
+    <button class="btn" id="zoomFit" title="Fit everything">100%</button>
+    <button class="btn" id="zoomIn" aria-label="Zoom in">+</button>
+  </div>
+
+  <aside id="side" hidden></aside>
+
+  <div id="stop" hidden><div></div></div>
+
+  <!-- Shown only when the page was opened as a file: then its style sheet, which hides this, is not found. -->
+  <p class="unserved">
+    This page is opened by the small server that comes with it. In your project, run:
+    python3 path/to/panelboard.py serve
+  </p>
+</body>
+</html>

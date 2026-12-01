@@ -1,0 +1,39 @@
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-size: var(--text-body);
+}
+
+.card {
+  max-width: var(--size-page);
+  margin: 48px auto;
+  padding: var(--space);
+  border: var(--stroke) solid var(--ink);
+  border-radius: var(--corner);
+  box-shadow: var(--shadow);
+}
+
+h1 {
+  font-family: var(--heading);
+  font-size: var(--text-title);
+}
+
+.inside {
+  padding: var(--space);
+  border: var(--stroke) solid var(--ink);
+  border-radius: var(--corner-inside);
+}
+
+button {
+  padding: var(--space) 20px;
+  border: 0;
+  border-radius: var(--corner);
+  background: var(--button-fill);
+  color: var(--paper);
+  font-weight: var(--weight-strong);
+  transition: opacity var(--duration) var(--ease);
+}
+
+button:disabled {
+  opacity: var(--opacity-off);
+}

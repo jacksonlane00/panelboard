@@ -1,0 +1,7 @@
+{
+  "panelboard": 1,
+  "title": "Example",
+  "reader": ["python3", ".panelboard/read.py"],
+  "shoot": null,
+  "backdrop": "photo"
+}
